@@ -4,7 +4,7 @@ This guide will show you how to use **Caddy** as a web server to host **Blogo** 
 
 - Docker installed on your server: https://docs.docker.com/engine/install/
 - A registered domain name and access to its DNS settings
-- A server with SSH access
+- A server with SSH access, and ports 80 and 443 open
 
 > [!NOTE] 
 > Since blogo is very lightweight, you can run it on a very cheap server.
