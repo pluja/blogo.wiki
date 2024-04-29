@@ -41,6 +41,8 @@ services:
     image: pluja/blogo:latest
     container_name: blogo
     restart: unless-stopped
+    networks:
+      - caddy
     volumes:
       - ./articles:/app/articles
     environment:
